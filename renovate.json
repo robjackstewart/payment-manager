@@ -2,5 +2,12 @@
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
   "extends": [
     "config:recommended"
+  ],
+  "packageRules": [
+    {
+      "description": "Angular 22 and typescript-eslint require TypeScript <6.1; remove when they support TypeScript 7",
+      "matchPackageNames": ["typescript"],
+      "allowedVersions": "<6.1"
+    }
   ]
 }
