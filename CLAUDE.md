@@ -2,7 +2,7 @@
 
 A payment-splitting app with three parts:
 
-- **`backend/`** — .NET 10 Web API, Clean Architecture. See `backend/CLAUDE.md`.
+- **`backend/`** — .NET 11 Web API, Clean Architecture. See `backend/CLAUDE.md`.
 - **`frontend/`** — Angular 21 + Material, signals-first, zoneless. See `frontend/CLAUDE.md`.
 - **`host/`** — .NET Aspire local dev host that wires up and runs the full stack. See `host/CLAUDE.md`.
 
